@@ -1,0 +1,12 @@
+{
+  "name": "com.krimelz.pivot-editor",
+  "version": "1.0.0",
+  "displayName": "Pivot Editor",
+  "description": "Editor tool for adjusting object pivots in Unity.",
+  "dependencies": {},
+  "author": {
+    "name": "krimelz",
+    "email": "krimzida21@gmail.com"
+  },
+  "unity": "2022.3"
+}

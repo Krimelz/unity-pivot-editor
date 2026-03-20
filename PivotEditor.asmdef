@@ -1,0 +1,24 @@
+{
+  "name": "PivotEditor",
+  "references": [
+    "Unity.ProBuilder"
+  ],
+  "optionalUnityReferences": [],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [
+    {
+      "name": "com.unity.probuilder",
+      "expression": "",
+      "define": "UNITY_PROBUILDER"
+    }
+  ],
+  "noEngineReferences": false
+}
